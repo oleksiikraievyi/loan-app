@@ -1,0 +1,22 @@
+[project]
+name = "loan-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.120.2",
+    "aiokafka>=0.11.0",
+    "redis>=5.2.0",
+    "sqlmodel>=0.0.22",
+    "pydantic-settings>=2.11.0",
+    "psycopg2-binary>=2.9.11",
+    "asyncpg>=0.30.0",
+    "greenlet>=3.2.4",
+    "setuptools>=80.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
